@@ -1,9 +1,6 @@
 # Description of mathematics function in mymath library.
-
 // The length of the line segment
-``
 **double lengthLineSegment(double, double, int, double fun(double))**
-
 // a, b - endpoints
 // n - the number of segments in the interval <a;b>
 
